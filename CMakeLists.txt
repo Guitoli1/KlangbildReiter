@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(KlangbildReiter VERSION 1.0.0)
+project(KlangbildReiter VERSION 1.1.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -30,6 +30,7 @@ juce_add_plugin(KlangbildReiter
     PLUGIN_CODE Kbri
     FORMATS ${KB_FORMATS}
     PRODUCT_NAME "Klangbild Reiter"
+    PLUGIN_NAME "KB Reiter"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
